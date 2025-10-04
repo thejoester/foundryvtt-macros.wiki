@@ -2,11 +2,11 @@ Macro Title: RollTable Sorted Preview
 Author: TheJoester (https://github.com/thejoester)
 Foundry VTT Version: 12+
 
-Description:
+**Description:**
 
 This macro allows a user to preview the contents of any RollTable in the world, sorted alphabetically by result text (ignoring leading numbers and Foundry link syntax).
 
-Features:
+**Features:**
 - Prompts the user to select a RollTable from a dropdown list of all tables.
 - Cleans up each entry by:
   - Removing Foundry-style inline links (@UUID[…]{Label})
