@@ -1,4 +1,4 @@
-## [Award XP](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/pf2e-award-xp.js)
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/pf2e-award-xp.js)
 - Select tokens of Enemies and Characters and run Macro
 - Will show report, can choose custom XP amount and enter optional note
 
