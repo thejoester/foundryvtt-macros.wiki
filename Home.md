@@ -8,7 +8,11 @@ Welcome to the foundryvtt-macros wiki!
 
 [**CSV to Roll Table**](https://github.com/thejoester/foundryvtt-macros/wiki/CSV-to-Roll-Table) - Upload a .csv file into a roll table
 
+[**List Modules**](https://github.com/thejoester/foundryvtt-macros/wiki/List-Modules) - List all modules, with version, and website link if available, sorted by enabled / disabled. 
+
 [**Send Whisper**](https://github.com/thejoester/foundryvtt-macros/wiki/Send-Whisper) - UI to send whisper to user
+
+[**Sorted RollTable Preview**](https://github.com/thejoester/foundryvtt-macros/wiki/RollTable-Sorted-Preview) - preview the contents of any RollTable in the world, sorted alphabetically
 
 ## PF2e Macros
 
@@ -17,6 +21,10 @@ Welcome to the foundryvtt-macros wiki!
 [**Award Hero Points**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-Hero-Points) - Award or set Hero Points for all actors in party, send message to chat.
 
 [**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Everlight-Crystal-Toggle) - This macro toggles the equipped state of the "Everlight Crystal".
+
+[**Group Roll**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Group-Roll) - (GM) Roll Check/Save for multiple selected tokens (Characters or NPCs) at once. 
+
+[**Party Recall Knowledge**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Party-Recall-Knowledge) - (GM) Roll Recall Knowledge for all party members, save to Journal.
 
 [**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
 
