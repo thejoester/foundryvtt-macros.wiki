@@ -24,6 +24,8 @@ Welcome to the foundryvtt-macros wiki!
 
 [**Group Roll**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Group-Roll) - (GM) Roll Check/Save for multiple selected tokens (Characters or NPCs) at once. 
 
+[**Make Loot Pile**](https://github.com/thejoester/foundryvtt-macros/wiki/Make-Loot-Pile) - (GM) Create single loot pile from multiple selected NPC tokens. 
+
 [**Party Recall Knowledge**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Party-Recall-Knowledge) - (GM) Roll Recall Knowledge for all party members, save to Journal.
 
 [**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
