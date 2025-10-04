@@ -1,4 +1,4 @@
-## [Bulk Set Scene Config](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/set-scene.js)
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/set-scene.js)
 
 Macro to bulk set scene configurations. 
 
