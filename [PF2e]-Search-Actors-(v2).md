@@ -2,4 +2,5 @@
 
 Search selected tokens, shows report of items, spells, featc, etc. 
 
-<img width="604" height="474" alt="image" src="https://github.com/user-attachments/assets/4e31bac3-f199-401c-8ce2-3d2976bad65b" />
+<img width="601" height="601" alt="image" src="https://github.com/user-attachments/assets/2f141116-f227-4de6-ab38-fb5e0f3d5b56" />
+
