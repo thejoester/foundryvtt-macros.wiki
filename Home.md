@@ -10,7 +10,7 @@ Welcome to the foundryvtt-macros wiki!
 
 ## PF2e Macros
 
-[**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/Toggle-Everlight-Crystal) - This macro toggles the equipped state of the "Everlight Crystal".
+[**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Everlight-Crystal-Toggle) - This macro toggles the equipped state of the "Everlight Crystal".
 
 [**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/PF2e-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
 
