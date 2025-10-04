@@ -8,13 +8,19 @@ Welcome to the foundryvtt-macros wiki!
 
 [**CSV to Roll Table**](https://github.com/thejoester/foundryvtt-macros/wiki/CSV-to-Roll-Table) - Upload a .csv file into a roll table
 
+[**Send Whisper**](https://github.com/thejoester/foundryvtt-macros/wiki/Send-Whisper) - UI to send whisper to user
+
 ## PF2e Macros
 
 [**Award XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-XP) - Award XP based on selected Tokens
 
+[**Award Hero Points**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-Hero-Points) - Award or set Hero Points for all actors in party, send message to chat.
+
 [**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Everlight-Crystal-Toggle) - This macro toggles the equipped state of the "Everlight Crystal".
 
 [**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
+
+[**Search Actors**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Search-Actors) - (GM) Search selected tokens, shows report of items, spells, featc, etc. 
 
 #### Marshal Class Macros
 [**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
