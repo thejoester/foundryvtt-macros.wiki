@@ -32,6 +32,8 @@ Welcome to the foundryvtt-macros wiki!
 
 [**Search Actors**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Search-Actors) - (GM) Search selected tokens, shows report of items, spells, featc, etc. 
 
+[**Show XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Show-XP) - Sends message to Chat showing all party actors and their current XP
+
 #### Marshal Class Macros
 [**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
 
