@@ -1,4 +1,4 @@
-## Macro
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/list-modules.js)
 
 Displays dialog with list of enabled and disabled modules, showing title, version, ID, and website link if available.
 
