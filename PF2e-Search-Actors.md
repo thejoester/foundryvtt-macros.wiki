@@ -1,0 +1,5 @@
+### Macro 
+
+Search selected token(s) for search term and display results sorted by item type (Feat, spell, consumable, equipment, etc.)
+
+<img width="401" height="381" alt="image" src="https://github.com/user-attachments/assets/cfb62716-0a8e-4598-b76f-71400f0756c8" />
