@@ -1,4 +1,4 @@
-### Macro
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/advanced-pull-to-scene.js)
 
 This macro allows a FoundryVTT GM to pull selected connected users to a chosen scene.
 
