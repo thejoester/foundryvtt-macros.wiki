@@ -1,4 +1,4 @@
-### [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/toggle-everlight-crystal.js) 
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/toggle-everlight-crystal.js) 
 
 This macro toggles the equipped state of the "Everlight Crystal". 
 
