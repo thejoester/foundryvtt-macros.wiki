@@ -18,7 +18,9 @@ Welcome to the foundryvtt-macros wiki!
 
 #### Marshal Class Macros
 [**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
+
 [**Inspiring Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Inspiring-Marchal-Stance) - Macro for [Inspiring Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6353) feat. 
+
 [**Strategist Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Marshal-Strategist-Stance) - Macro for Marshal [Strategist Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=7016) feat. 
 
 
