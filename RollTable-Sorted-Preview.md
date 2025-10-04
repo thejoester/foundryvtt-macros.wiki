@@ -1,6 +1,4 @@
-Macro Title: RollTable Sorted Preview
-Author: TheJoester (https://github.com/thejoester)
-Foundry VTT Version: 12+
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/roll-table-sorted-preview.js)
 
 **Description:**
 
