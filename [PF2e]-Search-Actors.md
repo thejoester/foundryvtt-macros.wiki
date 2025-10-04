@@ -1,4 +1,6 @@
-## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/search-actors.js)
+## [v2 Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/search-actor-v2.js)
+
+## [Macro (older)](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/search-actors.js)
 
 Search selected token(s) for search term and display results sorted by item type (Feat, spell, consumable, equipment, etc.)
 
