@@ -3,7 +3,8 @@ Author: TheJoester (https://github.com/thejoester)
 Foundry VTT Version: 12+
 
 Description:
-This macro allows a user to preview the contents of any RollTable inthe world, sorted alphabetically by result text (ignoring leading numbers and Foundry link syntax).
+
+This macro allows a user to preview the contents of any RollTable in the world, sorted alphabetically by result text (ignoring leading numbers and Foundry link syntax).
 
 Features:
 - Prompts the user to select a RollTable from a dropdown list of all tables.
