@@ -10,19 +10,19 @@ Welcome to the foundryvtt-macros wiki!
 
 ## PF2e Macros
 
+[**Award XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-XP) - Award XP based on selected Tokens
+
 [**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Everlight-Crystal-Toggle) - This macro toggles the equipped state of the "Everlight Crystal".
 
-[**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/PF2e-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
-
-[**Award XP**](https://github.com/thejoester/foundryvtt-macros/wiki/PF2e-Award-XP) - Award XP based on selected Tokens
+[**Prompt Class DC Save**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Prompt-Class-DC-Save) - Player or GM can prompt target token to make save (Fortitude / Reflex / Will) in chat message, DC is selected token's Class DC
 
 #### Marshal Class Macros
-[**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
+[**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
 
-[**Inspiring Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Inspiring-Marchal-Stance) - Macro for [Inspiring Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6353) feat. 
+[**Inspiring Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Inspiring-Marchal-Stance) - Macro for [Inspiring Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6353) feat. 
 
-[**Strategist Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/Marshal-Strategist-Stance) - Macro for Marshal [Strategist Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=7016) feat. 
+[**Strategist Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Marshal-Strategist-Stance) - Macro for Marshal [Strategist Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=7016) feat. 
 
 
 #### Adventure Specific 
-[**Kingmaker Helper: Toggle Hex Color**](https://github.com/thejoester/foundryvtt-macros/wiki/Kingmaker-Helper-%E2%80%90-Toggle-Hex-Color) - This macro is specific to the PF2E Kingmaker Helper module. It will toggle the "Show Colored Hexes" option.
+[**Kingmaker Helper: Toggle Hex Color**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Kingmaker-Helper-%E2%80%90-Toggle-Hex-Color) - This macro is specific to the PF2E Kingmaker Helper module. It will toggle the "Show Colored Hexes" option.
