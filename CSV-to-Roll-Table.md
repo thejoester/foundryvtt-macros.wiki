@@ -1,4 +1,4 @@
-### [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/importCSV.js)
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/importCSV.js)
 
 Upload a .csv file into a roll table 
 - Supports Header row
