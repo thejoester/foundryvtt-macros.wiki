@@ -1,4 +1,4 @@
-### [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/prompt-class-dc-save.js)
+## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/pf2e/prompt-class-dc-save.js)
 
 Prompt Class DC Save
 
