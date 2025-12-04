@@ -20,6 +20,8 @@ Welcome to the foundryvtt-macros wiki!
 
 [**Award Hero Points**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-Hero-Points) - Award or set Hero Points for all actors in party, send message to chat.
 
+[**Calculate Encounter Difficulty & XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Calculate-Encounter-Difficulty-&-XP) - Calculate Encounter Difficulty from Selected Tokens.
+
 [**Everlight Crystal Toggle**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Everlight-Crystal-Toggle) - This macro toggles the equipped state of the "Everlight Crystal".
 
 [**Group Roll**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Group-Roll) - (GM) Roll Check/Save for multiple selected tokens (Characters or NPCs) at once. 
