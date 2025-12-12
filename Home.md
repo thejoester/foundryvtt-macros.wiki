@@ -14,7 +14,7 @@ Welcome to the foundryvtt-macros wiki!
 
 [**Sorted RollTable Preview**](https://github.com/thejoester/foundryvtt-macros/wiki/RollTable-Sorted-Preview) - preview the contents of any RollTable in the world, sorted alphabetically
 
-[Toggle Lights](https://github.com/thejoester/foundryvtt-macros/wiki/Toggle-lights) - Toggle lights on and off.
+[**Toggle Lights**](https://github.com/thejoester/foundryvtt-macros/wiki/Toggle-lights) - Toggle lights on and off.
 
 ## PF2e Macros
 
