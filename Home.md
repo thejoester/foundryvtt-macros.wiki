@@ -16,6 +16,8 @@ Welcome to the foundryvtt-macros wiki!
 
 [**Toggle Lights**](https://github.com/thejoester/foundryvtt-macros/wiki/Toggle-lights) - Toggle lights on and off.
 
+[**World Data Report**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BFoundryVTT%5D-World-Data-Report) - Show report of world data sizes used by items (scenes/actors/items/etc.)
+
 ## PF2e Macros
 
 [**Award XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Award-XP) - Award XP based on selected Tokens
@@ -39,6 +41,8 @@ Welcome to the foundryvtt-macros wiki!
 [**Search Actors**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Search-Actors) - (GM) Search selected tokens, shows report of items, spells, featc, etc. 
 
 [**Show XP**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Show-XP) - Sends message to Chat showing all party actors and their current XP
+
+[**Sort Inventory**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Sort-inventory) - Sorts the selected token inventory.
 
 #### Marshal Class Macros
 [**Dread Marshal Stance**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Dread-Marshal-Stance) - Macro for [Dread Marshal Stance (AoN)](https://2e.aonprd.com/Feats.aspx?ID=6352) feat.
