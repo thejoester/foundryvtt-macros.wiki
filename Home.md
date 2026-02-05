@@ -53,4 +53,4 @@ Welcome to the foundryvtt-macros wiki!
 
 
 #### Adventure Specific 
-[**Kingmaker Helper: Toggle Hex Color**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Kingmaker-Helper-%E2%80%90-Toggle-Hex-Color) - This macro is specific to the PF2E Kingmaker Helper module. It will toggle the "Show Colored Hexes" option.
+[**Kingmaker Helper: Toggle Hex Color**](https://github.com/thejoester/foundryvtt-macros/wiki/%5BPF2e%5D-Kingmaker-Helper-%E2%80%90-Toggle-Hex-Color) - This macro is specific to the [PF2E Kingmaker Helper module](https://github.com/reyzor1991/pf2e-kingmaker-helper). It will toggle the "Show Colored Hexes" option.
