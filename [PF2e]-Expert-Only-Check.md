@@ -1,5 +1,3 @@
-# [PF2e] Expert Only Check
-
 Prompts only the party member who is *best* at a chosen check (skill / Perception / save).  
 Useful for “who’s the expert?” moments—like Recall Knowledge, Perception checks, or saves where you only want the top modifier to roll.
 
