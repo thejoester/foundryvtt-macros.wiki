@@ -19,7 +19,5 @@ This macro allows a user to preview the contents of any RollTable in the world, 
 	2. Choose a RollTable from the list.
 	3. The macro displays a scrollable text preview of the sorted results.
 
-
-<img width="75%" height="75%" alt="image" src="https://github.com/user-attachments/assets/768f39eb-f36d-435e-85f2-a65958072ba9" />
-
+<img width="75%" height="75%" alt="image" src="https://github.com/user-attachments/assets/2d25fcd3-fdb9-4d10-a774-c1d44a4a38b5" />
 
