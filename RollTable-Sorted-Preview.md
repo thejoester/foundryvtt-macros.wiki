@@ -20,6 +20,6 @@ This macro allows a user to preview the contents of any RollTable in the world, 
 	3. The macro displays a scrollable text preview of the sorted results.
 
 
-<img width="1184" height="843" alt="image" src="https://github.com/user-attachments/assets/d7631101-bb13-415d-9a5d-54edf27cad34" />
+<img width="75%" height="75%" alt="image" src="https://github.com/user-attachments/assets/768f39eb-f36d-435e-85f2-a65958072ba9" />
 
 
