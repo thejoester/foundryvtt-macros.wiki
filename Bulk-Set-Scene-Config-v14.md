@@ -1,10 +1,17 @@
 ## [Macro](https://github.com/thejoester/foundryvtt-macros/blob/main/macros/set-scene-v14.js)
 
-Macro to bulk set scene configurations. 
+### Macro to bulk set scene configurations.
 
-- Macro shows list of scenes, select scenes you want to change configuration for, then which configurations to set.
-<img width="727" height="534" alt="483512567-f9bcef01-0f9e-447e-9be6-4f615a080415" src="https://github.com/user-attachments/assets/2699637c-7cba-4892-b69a-56cb4a293d59" />
+- Macro shows a list of scenes, select the scenes you want to change configuration for, then which configurations to set.
+- Auto-detects the Foundry version and writes each setting to the correct v14 field (background color per-level, fog.mode, environment.*), falling back to the v13 fields on older cores.
 
+<img width="722" height="539" alt="image" src="https://github.com/user-attachments/assets/99ee1f6c-1148-45c1-bc0c-61fab299aa27" />
+
+
+### Settings notes
+
+- Background Color — check all levels beside it to apply the color to every level of each scene (v14). Left unchecked, only the default level is changed.
+- Fog Exploration — set the mode with CONFIG_FOG_EXPLORATION: 0 none, 1 individual, 2 shared. On v13 any non-zero value just enables fog.
 ### To change the configuration options
 Edit the macro and at the top set this section: 
 ```
